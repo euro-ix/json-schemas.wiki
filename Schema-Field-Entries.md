@@ -47,7 +47,3 @@
 * `open` - will peer on request unless there are specific mitigating circumstances.
 * `selective` - may peer.
 * `case-by-case` - each case is considered individually.
-
-
-
-
