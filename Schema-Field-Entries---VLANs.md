@@ -5,7 +5,9 @@
 `ixp_list.[].vlan.[].name` - the name used by the IXP to refer to this VLAN.  E.g. `INEX LAN1`, `LINX Extreme LAN`. 
 
 `ixp_list.[].vlan.[].ipv4.prefix` - the IPv4 prefix of the peering VLAN, e.g. `192.0.2.0`
+
 `ixp_list.[].vlan.[].ipv4.masklen` - the IPv4 prefix mask length of the peering VLAN, e.g. `24`
 
 `ixp_list.[].vlan.[].ipv6.prefix` - the IPv6 prefix of the peering VLAN, e.g. `2001:db8:f00d::`
+
 `ixp_list.[].vlan.[].ipv6.masklen` - the IPv6 prefix mask length of the peering VLAN, e.g. `64`
