@@ -17,3 +17,5 @@
 `ixp_list.[].name` - this is the full legal name of the IXP.  For example, `Internet Neutral Exchange Association Limited` rather than `INEX`.
 
 `ixp_list.[].url` - the full IXP web site URL.  This URL should contain the protocol, e.g. `http://www.inex.ie/` or `https://www.inex.ie/`, not just `www.inex.ie`.
+
+`ixp_list.[].stats_api` - the URL of the Euro-IX statistics export schema as presented by the IXP.  This schema has not yet been defined, so as of version 0.5 of the member list schema, this entry should be omitted from the output or else left blank.
