@@ -44,8 +44,8 @@
 
 `ixp_list.[].peering_policy_list` - a JSON array of peering policies available from IXP participants.  Most IXP participants use a limited number of peering policy types.  It is suggested that this field contain something similar to the following values:
 
-    - `open` - will peer on request unless there are specific mitigating circumstances
-    - `selective` - will probably peer on request
-    - `restrictive` - will probably not peer on request
-    - `case-by-case` - may initiate peering requests from time to time; will not peer otherwise
+* `open` - will peer on request unless there are specific mitigating circumstances
+* `selective` - will probably peer on request
+* `restrictive` - will probably not peer on request
+* `case-by-case` - may initiate peering requests from time to time; will not peer otherwise
 
