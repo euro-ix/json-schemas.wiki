@@ -16,3 +16,4 @@
 
 `ixp_list.[].name` - this is the full legal name of the IXP.  For example, `Internet Neutral Exchange Association Limited` rather than `INEX`.
 
+`ixp_list.[].url` - the full IXP web site URL.  This URL should contain the protocol, e.g. `http://www.inex.ie/` or `https://www.inex.ie/`, not just `www.inex.ie`.
