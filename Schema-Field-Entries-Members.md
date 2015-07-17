@@ -44,30 +44,30 @@
 
 `member_list.[].connection_list.[].if_list` - a list of physical switch interfaces which this connection uses.
 
-`member_list.[].connection_list.[].if_list.[].switch_id` -
+`member_list.[].connection_list.[].if_list.[].switch_id` - a reference to the switch ID as defined in `ixp_list.[].switch.[].id`.
 
-`member_list.[].connection_list.[].if_list.[].if_speed` -
+`member_list.[].connection_list.[].if_list.[].if_speed` - the physical speed of the interface.
 
-`member_list.[].connection_list.[].if_list.[].if_type` -
+`member_list.[].connection_list.[].if_list.[].if_type` - the physical type of the interface.  This is a free-text field which may vary from IXP to IXP.
 
 `member_list.[].connection_list.[].vlan_list` - a list of the 802.1q VLANs which are presented on the IXP participant interface.
 
-`member_list.[].connection_list.[].vlan_list.[].vlan_id` - 
+`member_list.[].connection_list.[].vlan_list.[].vlan_id` - a reference to the vlan ID as defined in `ixp_list.[].vlan.[].id`.
 
-`member_list.[].connection_list.[].vlan_list.[].mac_address` - 
+`member_list.[].connection_list.[].vlan_list.[].mac_address` - the IXP participant MAC address which is presented on the connection and associated with the primary ipv4 address.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv4.address` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv4.address` - the IXP participant's IPv4 address, written in dotted quad format.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv4.as_macro` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv4.as_macro` - the Internet Routing Registry database as-set macro which defines the list of IPv4 prefixes that the participant will present at the IXP.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv4.max_prefix` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv4.max_prefix` - the maximum number of IPv4 prefixes that the IXP partipicant will present at the IXP.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv4.routeserver` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv4.routeserver` - a boolean flag which indicates whether this address is connected to the IXP's IPv4 route servers defined on the IXP VLAN in question.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv6.address` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv6.address` - the IXP participant's IPv6 address, written in strict hexadecimal format (i.e. no scoped IPv4 addresses, etc).
 
-`member_list.[].connection_list.[].vlan_list.[].ipv6.as_macro` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv6.as_macro` - the Internet Routing Registry database as-set macro which defines the list of IPv6 prefixes that the participant will present at the IXP.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv6.max_prefix` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv6.max_prefix` - the maximum number of IPv6 prefixes that the IXP partipicant will present at the IXP.
 
-`member_list.[].connection_list.[].vlan_list.[].ipv6.routeserver` - 
+`member_list.[].connection_list.[].vlan_list.[].ipv6.routeserver` - a boolean flag which indicates whether this address is connected to the IXP's IPv6 route servers defined on the IXP VLAN in question.
