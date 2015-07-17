@@ -28,13 +28,19 @@
 
 `member_list.[].name` -
 
-`member_list.[].connection_list` - a list of the physical or virtual connections that the participant has to the IXP.
+`member_list.[].connection_list` - a list of the physical or virtual connections that the participant has to the IXP.  A `connection` in this sense may refer to a single physical port or a LAG bundle defined across multiple ports or even multiple switches.
 
 `member_list.[].connection_list.[].ixp_id` - a reference to the IXP infrastructure ID, `ixp_list.[].ixp_id` as defined in [Schema Field Entries](/euro-ix/json-schemas/wiki/Schema-Field-Entries).  This determines which IXP infrastructure this connection uses.
 
-`member_list.[].connection_list.[].state` - 
+`member_list.[].connection_list.[].state` - the current state of the port.  This is a text field and may vary from IXP to IXP.  It is suggested that IXPs consider the following list of states:
 
-`member_list.[].connection_list.[].connected_since` - 
+* `connected` - connected and operating normally
+* `notconnected` - physically not connected to the IXP due to some issue on the part of the IXP participant
+* `disabled` - disabled by the IXP
+* `quarantine` - connected to the IXP but in a quarantine state and not linked to the peering VLAN
+* `awaiting-xconnect` - both IXP and IXP participant ready for a connection, but waiting for a cross-connect from the colocation provider
+
+`member_list.[].connection_list.[].connected_since` - the delivery date of the physical link
 
 `member_list.[].connection_list.[].if_list` - a list of physical switch interfaces which this connection uses.
 
