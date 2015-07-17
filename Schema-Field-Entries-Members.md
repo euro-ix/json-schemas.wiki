@@ -14,19 +14,19 @@
 
 `member_list.[].name` -
 
-`member_list.[].name` -
+`member_list.[].url` -
 
-`member_list.[].name` -
+`member_list.[].peering_policy` -
 
-`member_list.[].name` -
+`member_list.[].peering_policy_url` -
 
-`member_list.[].name` -
+`member_list.[].member_since` -
 
-`member_list.[].name` -
+`member_list.[].contact_email` -
 
-`member_list.[].name` -
+`member_list.[].contact_phone` -
 
-`member_list.[].name` -
+`member_list.[].contact_hours` -
 
 `member_list.[].connection_list` - a list of the physical or virtual connections that the participant has to the IXP.  A `connection` in this sense may refer to a single physical port or a LAG bundle defined across multiple ports or even multiple switches.
 
