@@ -12,15 +12,15 @@
 * `probono` - pro bono participant on the IXP peering facility, e.g. AS112.
 * `other` - some other sort of participant at the IXP which isn't included in the categories above
 
-`member_list.[].name` -
+`member_list.[].name` - the name of the IXP participant.
 
-`member_list.[].url` -
+`member_list.[].url` - the IXP participant's normal commercial web site.
 
-`member_list.[].peering_policy` -
+`member_list.[].peering_policy` - the peering policy for the participant.  This should be one of the enumerated values from `ixp_list.[].peering_policy_list` in the [schema root](/euro-ix/json-schemas/wiki/Schema-Field-Entries).
 
-`member_list.[].peering_policy_url` -
+`member_list.[].peering_policy_url` - a URL to the participant's peering policy web page, if it exists.
 
-`member_list.[].member_since` -
+`member_list.[].member_since` - the date that the participant became a customer/member of the IXP.
 
 `member_list.[].contact_email` -
 
