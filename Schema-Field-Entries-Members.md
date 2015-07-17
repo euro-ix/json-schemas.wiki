@@ -22,11 +22,11 @@
 
 `member_list.[].member_since` - the date that the participant became a customer/member of the IXP.
 
-`member_list.[].contact_email` -
+`member_list.[].contact_email` - a JSON array of contact email addresses for the IXP participant.
 
-`member_list.[].contact_phone` -
+`member_list.[].contact_phone` - a JSON array of contact phone numbers for the IXP participant.
 
-`member_list.[].contact_hours` -
+`member_list.[].contact_hours` - the normal business operating hours for the IXP participant.
 
 `member_list.[].connection_list` - a list of the physical or virtual connections that the participant has to the IXP.  A `connection` in this sense may refer to a single physical port or a LAG bundle defined across multiple ports or even multiple switches.
 
