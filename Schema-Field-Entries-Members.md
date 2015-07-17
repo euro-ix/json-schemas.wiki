@@ -3,3 +3,65 @@
 `member_list` - a JSON array of IXP participants.
 
 `member_list.[].asnum` - the Autonomous System Number presented by the participant at the IXP.
+
+`member_list.[].member_type` - the IXP participant type.  This can be one of several enumerated values, including:
+
+* `peering` - regular peering participant at the IXP
+* `ixp` - the IXP itself
+* `routeserver` - a multilateral route server.  This field can be used for setting route-server specific policy.
+* `probono` - pro bono participant on the IXP peering facility, e.g. AS112.
+* `other` - some other sort of participant at the IXP which isn't included in the categories above
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].name` -
+
+`member_list.[].connection_list` - a list of the physical or virtual connections that the participant has to the IXP.
+
+`member_list.[].connection_list.[].ixp_id` - a reference to the IXP infrastructure ID, `ixp_list.[].ixp_id` as defined in [Schema Field Entries](/euro-ix/json-schemas/wiki/Schema-Field-Entries).  This determines which IXP infrastructure this connection uses.
+
+`member_list.[].connection_list.[].state` - 
+
+`member_list.[].connection_list.[].connected_since` - 
+
+`member_list.[].connection_list.[].if_list` - a list of physical switch interfaces which this connection uses.
+
+`member_list.[].connection_list.[].if_list.[].switch_id` -
+
+`member_list.[].connection_list.[].if_list.[].if_speed` -
+
+`member_list.[].connection_list.[].if_list.[].if_type` -
+
+`member_list.[].connection_list.[].vlan_list` - a list of the 802.1q VLANs which are presented on the IXP participant interface.
+
+`member_list.[].connection_list.[].vlan_list.[].vlan_id` - 
+
+`member_list.[].connection_list.[].vlan_list.[].mac_address` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv4.address` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv4.as_macro` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv4.max_prefix` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv4.routeserver` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv6.address` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv6.as_macro` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv6.max_prefix` - 
+
+`member_list.[].connection_list.[].vlan_list.[].ipv6.routeserver` - 
