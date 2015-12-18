@@ -20,7 +20,7 @@
 
 `ixp_list.[].stats_api` - the URL of the Euro-IX statistics export schema as presented by the IXP.  This schema has not yet been defined, so as of version 0.5 of the member list schema, this entry should be omitted from the output or else left blank.
 
-`ixp_list.[].stats_api` - the 2-character [ISO3166](https://en.wikipedia.org/wiki/ISO_3166-1) country code where the IXP is legally registered.
+`ixp_list.[].country` - the 2-character [ISO3166](https://en.wikipedia.org/wiki/ISO_3166-1) country code where the IXP is legally registered.
 
 `ixp_list.[].ixf_id` - the numeric index of the IXP in the IX Federation database.  This is defined as the `id` of the IXP in the online IX-F database which can be found at the following endpoint: `http://db.ix-f.net/api/ixp`.  Note that this is a persistent index keyed on an external database source.
 
