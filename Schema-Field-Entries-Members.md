@@ -46,7 +46,7 @@
 
 `member_list.[].connection_list.[].if_list.[].switch_id` - a reference to the switch ID as defined in `ixp_list.[].switch.[].id`.
 
-`member_list.[].connection_list.[].if_list.[].if_speed` - the physical speed of the interface.
+`member_list.[].connection_list.[].if_list.[].if_speed` - the physical speed of the interface in mbit/sec.
 
 `member_list.[].connection_list.[].if_list.[].if_type` - the physical type of the interface.  This is a free-text field which may vary from IXP to IXP.
 
