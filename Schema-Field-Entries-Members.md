@@ -20,7 +20,7 @@
 
 `member_list.[].peering_policy_url` - a URL to the participant's peering policy web page, if it exists.
 
-`member_list.[].member_since` - the date that the participant became a customer/member of the IXP.
+`member_list.[].member_since` - the date (ISO 8601) that the participant became a customer/member of the IXP.
 
 `member_list.[].contact_email` - a JSON array of contact email addresses for the IXP participant.
 
@@ -40,7 +40,7 @@
 * `quarantine` - connected to the IXP but in a quarantine state and not linked to the peering VLAN
 * `awaiting-xconnect` - both IXP and IXP participant ready for a connection, but waiting for a cross-connect from the colocation provider
 
-`member_list.[].connection_list.[].connected_since` - the delivery date of the physical link
+`member_list.[].connection_list.[].connected_since` - the delivery date (ISO 8601) of the physical link
 
 `member_list.[].connection_list.[].if_list` - a list of physical switch interfaces which this connection uses.
 
