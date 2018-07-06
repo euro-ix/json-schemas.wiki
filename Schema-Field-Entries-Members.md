@@ -62,6 +62,10 @@
 
 `member_list.[].connection_list.[].vlan_list.[].ipv4.routeserver` - a boolean flag which indicates whether this address is connected to the IXP's IPv4 route servers defined on the IXP VLAN in question.
 
+`member_list.[].connection_list.[].vlan_list.[].ipv4.mac_addresses` - MAC address of the member interface (format: lowercase string xx:xx:xx:xx:xx:xx).
+
+`member_list.[].connection_list.[].vlan_list.[].ipv4.service_type` - ENUM field to indicate the service type(s) available from this connection. Defined types: 'ixrouteserver' (IX operated route server), 'ixroutecollector' (IX operated route collector)
+
 `member_list.[].connection_list.[].vlan_list.[].ipv6.address` - the IXP participant's IPv6 address, written in strict hexadecimal format (i.e. no scoped IPv4 addresses, etc).
 
 `member_list.[].connection_list.[].vlan_list.[].ipv6.as_macro` - the Internet Routing Registry database as-set macro which defines the list of IPv6 prefixes that the participant will present at the IXP.
@@ -69,3 +73,7 @@
 `member_list.[].connection_list.[].vlan_list.[].ipv6.max_prefix` - the maximum number of IPv6 prefixes that the IXP partipicant will present at the IXP.
 
 `member_list.[].connection_list.[].vlan_list.[].ipv6.routeserver` - a boolean flag which indicates whether this address is connected to the IXP's IPv6 route servers defined on the IXP VLAN in question.
+
+`member_list.[].connection_list.[].vlan_list.[].ipv6.mac_addresses` - MAC address of the member interface (format: lowercase string xx:xx:xx:xx:xx:xx).
+
+`member_list.[].connection_list.[].vlan_list.[].ipv6.service_type` - ENUM field to indicate the service type(s) available from this connection. Defined types: 'ixrouteserver' (IX operated route server), 'ixroutecollector' (IX operated route collector)
