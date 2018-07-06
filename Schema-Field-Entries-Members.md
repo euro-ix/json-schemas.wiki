@@ -8,8 +8,6 @@
 
 * `peering` - regular peering participant at the IXP
 * `ixp` - the IXP itself
-* `routeserver` - a multilateral route server.  This field can be used for setting route-server specific policy.
-* `probono` - pro bono participant on the IXP peering facility, e.g. AS112.
 * `other` - some other sort of participant at the IXP which isn't included in the categories above
 
 `member_list.[].name` - the name of the IXP participant.
