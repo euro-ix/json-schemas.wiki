@@ -67,8 +67,8 @@
 `member_list.[].connection_list.[].vlan_list.[].ipv4.service_type` - ENUM field to indicate the service type(s) available from this connection.
 
 Defined types:
-* 'ixrouteserver' - IX operated route server
-* 'ixroutecollector' - IX operated route collector
+* `ixrouteserver` - IX operated route server
+* `ixroutecollector` - IX operated route collector
 
 `member_list.[].connection_list.[].vlan_list.[].ipv6.address` - the IXP participant's IPv6 address, written in strict hexadecimal format (i.e. no scoped IPv4 addresses, etc).
 
@@ -83,5 +83,5 @@ Defined types:
 `member_list.[].connection_list.[].vlan_list.[].ipv6.service_type` - ENUM field to indicate the service type(s) available from this connection.
 
 Defined types:
-* 'ixrouteserver' - IX operated route server
-* 'ixroutecollector' - IX operated route collector
+* `ixrouteserver` - IX operated route server
+* `ixroutecollector` - IX operated route collector
