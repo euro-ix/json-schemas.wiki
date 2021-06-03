@@ -12,4 +12,4 @@
 
 `ixp_list.[].switch.[].city` - the city where the switch colocation centre is located.
 
-`ixp_list.[].switch.[].country` - the country where the switch colocation centre is located.
+`ixp_list.[].switch.[].country` - the 2-character ISO3166 country code where the switch colocation centre is located.
